@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Problems</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>MACHINE PROBLEMS</h1>
+
+        <!-- Problem 1 -->
+       <div class="problem">
+            <h2>Problem 1: Replace All</h2>
+            <p>The output should have no spaces</p>
+            <div class="input-group">
+                <label>Input:</label>
+                <input type="text" id="input1" placeholder="">
+            </div>
+            <button onclick="replaceAll()">RUN</button>
+            <div class="output empty" id="output1">Output will appear here...</div>
+        </div>
+
+        <!-- Problem 2 -->
+        <div class="problem">
+            <h2>Problem 2: Search Word</h2>
+            <p>Check if a word exists in the given sentence.</p>
+            <div class="input-group">
+                <label>Sentence:</label>
+                <input type="text" id="sentence2" placeholder="">
+            </div>
+            <div class="input-group">
+                <label>Word to search:</label>
+                <input type="text" id="word2" placeholder="">
+            </div>
+            <button onclick="searchWord()">SEARCH</button>
+            <div class="output empty" id="output2">Output will appear here...</div>
+        </div>
+
+        <!-- Test Problem #3 -->
+        <div class="problem">
+            <h2>Problem 3: Replace Word</h2>
+            <p>Replace the first occurrence of a word in a sentence.</p>
+            <div class="input-group">
+                <label>Sentence:</label>
+                <input type="text" id="sentence3" placeholder="">
+            </div>
+            <div class="input-group">
+                <label>Word to replace:</label>
+                <input type="text" id="oldWord3" placeholder="">
+            </div>
+            <div class="input-group">
+                <label>New word:</label>
+                <input type="text" id="newWord3" placeholder="">
+            </div>
+            <button onclick="replaceWord()">REPLACE</button>
+            <div class="output empty" id="output3">Output will appear here...</div>
+        </div>
+
+        <!-- Problem 4 -->
+        <div class="problem">
+            <h2>Problem 4: Count Characters</h2>
+            <p>Count the number of characters in the input text </p>
+            <div class="input-group">
+                <label>Input:</label>
+                <input type="text" id="input4" placeholder="">
+            </div>
+            <button onclick="countCharacters()">COUNT</button>
+            <div class="output empty" id="output4">Output will appear here...</div>
+        </div>
+
+        <!-- Problem 5 -->
+        <div class="problem">
+            <h2>Problem 5: Email Check</h2>
+            <p>Check if the input is a valid email </p>
+            <div class="input-group">
+                <label>Email:</label>
+                <input type="text" id="email5" placeholder="student@email.com">
+            </div>
+            <button onclick="emailCheck()">CHECK</button>
+            <div class="output empty" id="output5">Output will appear here...</div>
+        </div>
+    </div>
+
+</body>
+</html>
